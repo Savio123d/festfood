@@ -21,6 +21,7 @@ public class PessoaService {
     public List<PessoaModel> findAll() {
         return pessoaRepository.findAll();
     }
+}
 
     public Optional<PessoaModel> findById(Long id) {
         return pessoaRepository.findById(id);
